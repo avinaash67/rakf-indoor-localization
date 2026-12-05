@@ -10,4 +10,6 @@ A **Robust Adaptive Kalman Filter (RAKF)** that keeps tracking a walking person 
 
 **[▶ View the project page](https://avinaash67.github.io/rakf-indoor-localization/)** · **[Poster (PDF)](poster.pdf)** · **[Full thesis (PDF)](Master_Thesis_Avinaash_Manoharan_2021.pdf)**
 
+<p align="center"><a href="poster.pdf"><img src="poster.png" width="100%" alt="One-page poster of the master thesis"/></a></p>
+
 <sub>Avinaash Manoharan · M.Sc. Embedded Systems Design · Supervisors: Prof. Dr.-Ing. Uwe Werner, Dipl.-Inf. Zied Ghrairi (BIBA)</sub>
